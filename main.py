@@ -22,7 +22,9 @@ import sys
 DATA_FILE = os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "data", "birth_rate.csv"
 )
-CHART_FILE = "birth_rate.png"
+CHART_FILE = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "charts", "birth_rate.png"
+)
 PROJECT_TO = 2035
 
 
@@ -116,6 +118,7 @@ def main():
     plt.legend()
     plt.grid(alpha=0.3)
     plt.tight_layout()
+    os.makedirs(os.path.dirname(CHART_FILE), exist_ok=True)
     plt.savefig(CHART_FILE, dpi=150)
     print("\nChart saved to %s" % CHART_FILE)
     return 0
