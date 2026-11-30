@@ -1,6 +1,6 @@
 # Birth Rate Trend Projection
 
-Fits a straight-line trend to 35 years of US birth rates and projects it forward to **2035**.
+Fits a straight-line trend to 34 years of US birth rates (1990–2023) and projects it forward to **2035**.
 
 ![US birth rate and linear projection to 2035](charts/birth_rate.png)
 
